@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>آرایشگاه نور | نوبت‌یار</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800;900&display=swap">
+<style>
+:root{--bg:#fbf6ef;--card:#fff;--tx:#2b1a33;--mut:#7d6a86;--pri:#6b2f7f;--priS:#f3e6f7;--gold:#d99a2b;--bd:#eadfee;--bad:#c0392b;--sh:0 8px 24px rgba(107,47,127,.12);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#150b1b;--card:#22142b;--tx:#f6ecf8;--mut:#a995b3;--pri:#c78be0;--priS:#33203f;--gold:#f0b848;--bd:#3a2547;--sh:0 8px 24px rgba(0,0,0,.4)}}
+:root[data-theme="dark"]{--bg:#150b1b;--card:#22142b;--tx:#f6ecf8;--mut:#a995b3;--pri:#c78be0;--priS:#33203f;--gold:#f0b848;--bd:#3a2547;--sh:0 8px 24px rgba(0,0,0,.4)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.7}
+.hero{position:relative;overflow:hidden;color:#fff;text-align:center;padding:30px 16px 54px;background:radial-gradient(circle at 50% 0%,#8e3fa6 0%,#3a1450 55%,#1c0a29 100%)}
+.hero svg{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.hero h1{position:relative;margin:6px 0 0;font-size:34px;font-weight:900;letter-spacing:-.5px;background:linear-gradient(90deg,#ffe6a8,#f0b848,#ffe6a8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{position:relative;margin:0;font-size:13px;opacity:.85}
+.logo{position:relative;font-size:38px;filter:drop-shadow(0 0 14px #f0b848)}
+nav{display:flex;gap:6px;margin:-26px 12px 14px;padding:6px;background:var(--card);border-radius:18px;box-shadow:var(--sh);position:sticky;top:calc(env(safe-area-inset-top,0px) + 6px);z-index:5}
+nav button{flex:1;padding:10px 4px;border:0;background:none;color:var(--mut);border-radius:13px;font:inherit;font-size:13px;font-weight:600;cursor:pointer;position:relative}
+nav button.on{background:linear-gradient(135deg,var(--pri),#a24cc0);color:#fff;box-shadow:0 4px 14px rgba(107,47,127,.4)}
+.dot{position:absolute;top:-2px;left:4px;background:var(--gold);color:#2b1a33;border-radius:99px;font-size:10px;min-width:18px;height:18px;line-height:18px}
+main{max-width:720px;margin:0 auto;padding:0 12px 40px}
+.card{background:var(--card);border-radius:20px;padding:16px;margin-bottom:14px;box-shadow:var(--sh);border:1px solid var(--bd)}
+h2{display:flex;align-items:center;gap:8px;font-size:15px;margin:0 0 12px}
+h2 i{font-style:normal;width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--gold),#f5d27a);color:#2b1a33;display:grid;place-items:center;font-size:13px;font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.svc{padding:12px 8px;border:1.5px solid var(--bd);border-radius:16px;background:var(--bg);color:var(--tx);font:inherit;font-size:13px;cursor:pointer;text-align:center;transition:.2s}
+.svc b{display:block;font-size:24px}
+.svc.on{border-color:var(--gold);background:var(--priS);box-shadow:0 0 0 3px rgba(217,154,43,.25);transform:translateY(-2px)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:8px 14px;border:1.5px solid var(--bd);border-radius:99px;background:var(--bg);color:var(--tx);font:inherit;font-size:13px;cursor:pointer}
+.chip.on{background:linear-gradient(135deg,var(--pri),#a24cc0);color:#fff;border-color:transparent;box-shadow:0 4px 12px rgba(107,47,127,.35)}
+.chip:disabled{opacity:.3;cursor:not-allowed;text-decoration:line-through}
+.btn{width:100%;padding:13px;border:0;border-radius:14px;background:linear-gradient(135deg,var(--gold),#f0b848);color:#2b1a33;font:inherit;font-weight:800;cursor:pointer;box-shadow:0 6px 16px rgba(217,154,43,.35)}
+.btn.sec{background:var(--priS);color:var(--pri);box-shadow:none}.btn.bad{background:var(--bad);color:#fff;box-shadow:none}
+.btn:disabled{opacity:.35;box-shadow:none}
+input{width:100%;padding:12px;border-radius:12px;border:1.5px solid var(--bd);background:var(--bg);color:var(--tx);font:inherit}
+input:focus{outline:0;border-color:var(--gold)}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
+.row{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:9px 0;border-bottom:1px dashed var(--bd);font-size:13px}
+.row:last-child{border:0}
+.sm{font-size:12px;color:var(--mut)}
+.tag{font-size:11px;padding:3px 10px;border-radius:99px;background:var(--priS);color:var(--pri);white-space:nowrap}
+.tag.new{background:var(--gold);color:#2b1a33;font-weight:700}
+.act{display:flex;gap:6px;margin-top:8px}.act button{padding:8px;font-size:12px}
+.note{border-radius:16px;background:linear-gradient(135deg,var(--priS),var(--card));border:1px solid var(--bd);padding:12px 14px;font-size:13px;margin-bottom:14px}
+.msg{background:var(--priS);border-radius:16px 16px 16px 4px;padding:12px;margin-bottom:10px;font-size:13px}
+.toast{position:fixed;bottom:calc(16px + env(safe-area-inset-bottom,0px));left:12px;right:12px;max-width:500px;margin:auto;background:#2b1a33;color:#ffe6a8;padding:13px;border-radius:14px;font-size:13px;z-index:9;box-shadow:var(--sh)}
+</style>
+</head>
+<body>
+<div class="hero">
+<svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice"><g stroke="#f0b848" stroke-width="1.2" fill="none"><circle cx="200" cy="0" r="60"/><circle cx="200" cy="0" r="110" opacity=".6"/><circle cx="200" cy="0" r="170" opacity=".35"/><path d="M200 0L40 200M200 0L120 200M200 0L200 200M200 0L280 200M200 0L360 200" opacity=".4"/></g></svg>
+<div class="logo">✂️</div><h1>آرایشگاه نور</h1><p>نوبت‌یار هوشمند · رزرو آنلاین و یادآوری خودکار</p>
+</div>
+<nav id="nav"></nav>
+<main id="app"></main>
+<div id="toast" class="toast" hidden></div>
+<script>
+const H=3600e3,CANCEL_MS=2*H,REMIND_MS=3*H,DEP=0.3;
+const SERVICES=[{n:'کوتاهی مو',p:300000,e:'💇‍♀️'},{n:'رنگ مو',p:1200000,e:'🎨'},{n:'مش و هایلایت',p:1800000,e:'✨'},{n:'اصلاح صورت',p:200000,e:'🪒'},{n:'کراتینه',p:2500000,e:'💆‍♀️'}];
+let offset=0,tab='c',sel={},bookings=[],msgs=[],unseenO=0,unseenA=0,nid=1;
+const now=()=>Date.now()+offset;
+const fa=n=>Number(n).toLocaleString('fa-IR');
+const tm=ms=>new Date(ms).toLocaleTimeString('fa-IR',{hour:'2-digit',minute:'2-digit'});
+const dt=ms=>new Date(ms).toLocaleDateString('fa-IR',{weekday:'long',month:'long',day:'numeric'});
+const en=s=>(s||'').replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d));
+const $=id=>document.getElementById(id);
+function toast(t){const e=$('toast');e.textContent=t;e.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>e.hidden=true,3500)}
+function days(){const d=new Date(now());d.setHours(0,0,0,0);return[0,1,2,3].map(i=>d.getTime()+i*864e5)}
+function slots(day,di){return[10,11,12,13,14,15,16,17,18].map(h=>{const s=day+h*H;const busy=(di*7+h)%4==0||bookings.some(b=>b.status=='active'&&b.start==s&&b.id!=sel.editId);return{s,off:busy||s<now()+H/2}})}
+const canChange=b=>b.start-now()>CANCEL_MS;
+function setTab(t){tab=t;if(t=='o')unseenO=0;if(t=='a')unseenA=0;render()}
+function pick(k,v){sel[k]=v;if(k=='day')sel.slot=null;render()}
+function confirmBook(){
+ const sv=SERVICES[sel.service];
+ if(sel.editId){const b=bookings.find(x=>x.id==sel.editId);b.start=sel.slot;b.service=sv.n;b.reminded=false;unseenO++;toast('نوبت شما تغییر کرد.')}
+ else{
+  const fn=(sel.fn||'').trim(),ln=(sel.ln||'').trim(),ph=en(sel.ph).trim();
+  if(!fn||!ln)return toast('نام و نام خانوادگی را وارد کنید.');
+  if(!/^09\d{9}$/.test(ph))return toast('شمارهٔ موبایل معتبر نیست (مثلاً 09123456789).');
+  bookings.push({id:nid++,fn,ln,phone:ph,service:sv.n,price:sv.p,start:sel.slot,status:'active',reminded:false});unseenO++;toast('بیعانه پرداخت و نوبت ثبت شد ✅');sel={fn,ln,ph}}
+ if(sel.editId)sel={};tab='c';render()}
+function cancel(id){const b=bookings.find(x=>x.id==id);if(!canChange(b))return toast('لغو فقط تا ۲ ساعت قبل از نوبت ممکن است.');b.status='cancelled';unseenO++;toast('نوبت لغو شد.');render()}
+function edit(id){const b=bookings.find(x=>x.id==id);if(!canChange(b))return toast('تغییر فقط تا ۲ ساعت قبل از نوبت ممکن است.');sel={editId:id,service:SERVICES.findIndex(s=>s.n==b.service)};render();scrollTo(0,0)}
+function jump(){const b=bookings.filter(x=>x.status=='active'&&!x.reminded).sort((a,c)=>a.start-c.start)[0];if(!b)return toast('ابتدا یک نوبت رزرو کنید.');offset=b.start-REMIND_MS-Date.now()+1000;agent();toast('زمان شبیه‌سازی‌شده: ۳ ساعت مانده به نوبت')}
+function agent(){bookings.forEach(b=>{const left=b.start-now();if(b.status=='active'&&!b.reminded&&left<=REMIND_MS&&left>0){b.reminded=true;msgs.push({id:b.id,ph:b.phone,txt:`سلام ${b.fn} ${b.ln} عزیز 👋\nیادآوری از آرایشگاه نور: نوبت «${b.service}» شما ساعت ${tm(b.start)} است.\nاگر قصد لغو یا تغییر دارید، این آخرین فرصت است (تا ۲ ساعت قبل از نوبت).`});unseenA++;toast('🤖 AI Agent یک یادآوری ارسال کرد');render()}})}
+setInterval(agent,1000);
+function render(){
+ $('nav').innerHTML=[['c','رزرو نوبت'],['o','پنل آرایشگر',unseenO],['a','AI Agent',unseenA]].map(([k,l,n])=>`<button class="${tab==k?'on':''}" onclick="setTab('${k}')">${l}${n?`<span class="dot">${fa(n)}</span>`:''}</button>`).join('');
+ $('app').innerHTML=tab=='c'?viewC():tab=='o'?viewO():viewA();
+}
+function viewC(){
+ const D=days(),sv=SERVICES[sel.service];
+ let h=`<div class="card"><h2><i>۱</i>${sel.editId?'تغییر نوبت':'انتخاب خدمت'}</h2><div class="grid">${SERVICES.map((s,i)=>`<button class="svc ${sel.service==i?'on':''}" onclick="pick('service',${i})"><b>${s.e}</b>${s.n}<br><span class="sm">${fa(s.p)} تومان</span></button>`).join('')}</div></div>`;
+ if(sv){h+=`<div class="card"><h2><i>۲</i>روز و ساعت خالی</h2><div class="chips" style="margin-bottom:12px">${D.map((d,i)=>`<button class="chip ${sel.day===i?'on':''}" onclick="pick('day',${i})">${dt(d)}</button>`).join('')}</div>`;
+  if(sel.day!=null)h+=`<div class="chips">${slots(D[sel.day],sel.day).map(x=>`<button class="chip ${sel.slot==x.s?'on':''}" ${x.off?'disabled':''} onclick="pick('slot',${x.s})">${tm(x.s)}</button>`).join('')}</div><p class="sm">ساعت‌های خط‌خورده پر هستند.</p>`;
+  h+='</div>'}
+ if(sv&&sel.slot){h+=`<div class="card"><h2><i>۳</i>اطلاعات و پرداخت</h2>${sel.editId?'':`<div class="f2"><input placeholder="نام" value="${sel.fn||''}" oninput="sel.fn=this.value"><input placeholder="نام خانوادگی" value="${sel.ln||''}" oninput="sel.ln=this.value"></div><input type="tel" inputmode="tel" placeholder="شمارهٔ موبایل (۰۹۱۲...)" value="${sel.ph||''}" oninput="sel.ph=this.value" style="margin-bottom:12px;direction:ltr;text-align:right">`}
+  <div class="row"><span>${sv.n} — ${dt(sel.slot)}، ${tm(sel.slot)}</span></div>
+  ${sel.editId?'<p class="sm">برای تغییر نوبت، پرداخت جدید لازم نیست.</p>':`<div class="row"><span>مبلغ کل</span><b>${fa(sv.p)} تومان</b></div><div class="row"><span>بیعانه (۳۰٪)</span><b>${fa(sv.p*DEP)} تومان</b></div>`}
+  <button class="btn" style="margin-top:8px" onclick="confirmBook()">${sel.editId?'ثبت تغییر':'پرداخت بیعانه و ثبت نوبت (شبیه‌سازی)'}</button></div>`}
+ const mine=bookings.filter(b=>b.status=='active').sort((a,c)=>a.start-c.start);
+ h+=`<div class="card"><h2><i>♥</i>نوبت‌های من</h2>${mine.length?mine.map(b=>`<div class="row" style="display:block"><b>${b.service}</b> — ${dt(b.start)}، ${tm(b.start)}<div class="act"><button class="btn sec" onclick="edit(${b.id})" ${canChange(b)?'':'disabled'}>تغییر</button><button class="btn bad" onclick="cancel(${b.id})" ${canChange(b)?'':'disabled'}>لغو</button></div>${canChange(b)?'':'<div class="sm">زمان لغو/تغییر گذشته است (کمتر از ۲ ساعت).</div>'}</div>`).join(''):'<p class="sm">هنوز نوبتی ندارید.</p>'}</div>`;
+ return h}
+function viewO(){
+ const all=[...bookings].sort((a,c)=>a.start-c.start),act=all.filter(b=>b.status=='active');
+ return `<div class="note">🔔 پنل آرایشگر: با هر رزرو، تغییر یا لغو، اعلان جدید دریافت می‌شود.</div>
+ <div class="card"><h2><i>∑</i>خلاصه</h2><div class="row"><span>نوبت‌های فعال</span><b>${fa(act.length)}</b></div><div class="row"><span>بیعانهٔ دریافتی</span><b>${fa(act.reduce((s,b)=>s+b.price*DEP,0))} تومان</b></div></div>
+ <div class="card"><h2><i>☰</i>فهرست نوبت‌ها</h2>${all.length?all.map(b=>`<div class="row"><span><b>${b.fn} ${b.ln}</b> — ${b.service}<br><span class="sm">${dt(b.start)}، ${tm(b.start)} · ${fa(b.phone)}</span></span><span class="tag ${b.status=='cancelled'?'':'new'}">${b.status=='cancelled'?'لغو شد':b.reminded?'یادآوری شد':'رزرو جدید'}</span></div>`).join(''):'<p class="sm">نوبتی ثبت نشده است.</p>'}</div>`}
+function viewA(){
+ return `<div class="note">🤖 <b>نقش AI Agent:</b> ۳ ساعت قبل از هر نوبت، پیام یادآوری می‌فرستد و آخرین فرصت لغو یا تغییر را اعلام می‌کند.</div>
+ <div class="card"><h2><i>⇄</i>ورودی و خروجی</h2><div class="row"><span>ورودی</span><span class="sm" style="text-align:left">تاریخ و ساعت نوبت، اطلاعات مشتری، قوانین لغو</span></div><div class="row"><span>خروجی</span><span class="sm" style="text-align:left">پیام یادآوری + آخرین فرصت لغو/تغییر</span></div></div>
+ <div class="card"><h2><i>⏩</i>شبیه‌سازی</h2><p class="sm">برای دیدن عملکرد Agent بدون انتظار، زمان را به لحظهٔ یادآوری ببرید.</p><button class="btn" onclick="jump()">برو به ۳ ساعت قبل از نوبت</button></div>
+ <div class="card"><h2><i>✉</i>پیام‌های ارسال‌شده</h2>${msgs.length?msgs.map(m=>`<div class="msg"><div class="sm">پیامک به ${fa(m.ph)}</div>${m.txt.replace(/\n/g,'<br>')}<div class="act"><button class="btn sec" onclick="edit(${m.id});setTab('c')">تغییر</button><button class="btn bad" onclick="cancel(${m.id})">لغو</button></div></div>`).join(''):'<p class="sm">هنوز پیامی ارسال نشده است.</p>'}</div>`}
+render();
+</script>
+</body>
+</html>
